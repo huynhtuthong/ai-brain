@@ -3,7 +3,7 @@
 ## 1. Thông tin cơ bản
 
 - **Tên gọi:** Thông.
-- **Khu vực sinh sống và làm việc:** Thành phố Vũng Tàu, Việt Nam.
+- **Khu vực sinh sống và làm việc:** Phường Vũng Tàu, Thành phố Hồ Chí Minh, Việt Nam.
 - **Nghề nghiệp:** Nhân viên lưu trữ hồ sơ và tổng hợp dữ liệu.
 - **Lĩnh vực công tác:** Kiểm tra không phá hủy (Non-Destructive Testing — NDT).
 - **Môi trường làm việc chính:** Microsoft Office 365.
